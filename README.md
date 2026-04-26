@@ -17,7 +17,7 @@ The four public-facing portfolio repositories are currently private during a pol
 ### healthguard — final-year dissertation
 *Private — available on request* · [github.com/benpullen03/healthguard](https://github.com/benpullen03/healthguard)
 
-Offline-first Android health app talking to a FastAPI microservice that serves *two* tuned scikit-learn risk classifiers — coronary heart disease (UCI Cleveland) and type-2 diabetes (Pima Indians) — behind a single `ModelService` and a shared, condition-aware safety/explanation layer. **114 backend tests**, Dockerised, with a cross-dataset comparative evaluation as a first-class output. Kotlin · Jetpack Compose · Hilt · Room · WorkManager · FastAPI · scikit-learn · Docker.
+Offline-first Android health app talking to a FastAPI microservice that serves *two* tuned scikit-learn risk classifiers — coronary heart disease (UCI Cleveland) and type-2 diabetes (Pima Indians) — behind a single `ModelService` and a shared, condition-aware safety/explanation layer. **114 backend tests**, Dockerised, with a cross-dataset comparative evaluation as a first-class output. Kotlin · Jetpack Compose · Hilt · Room · WorkManager · FastAPI · scikit-learn · Docker. This is also the paper that is currently under review for publishing.
 
 ### sim-engine — multi-agent simulation engine
 *Private — available on request* · [github.com/benpullen03/sim-engine](https://github.com/benpullen03/sim-engine)
