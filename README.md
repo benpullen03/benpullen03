@@ -15,22 +15,22 @@ My academic specialism is machine learning, with a focus on its application to m
 The four public-facing portfolio repositories are currently private during a polish pass. Links resolve to 404 until I flip them. **If you're a recruiter or hiring manager, please ask and I'll grant read access immediately** — `benpullen07@gmail.com`.
 
 ### healthguard — final-year dissertation
-*Private — available on request* · [github.com/benpullen03/healthguard](https://github.com/benpullen03/healthguard)
+[github.com/benpullen03/healthguard](https://github.com/benpullen03/healthguard)
 
 Offline-first Android health app talking to a FastAPI microservice that serves *two* tuned scikit-learn risk classifiers — coronary heart disease (UCI Cleveland) and type-2 diabetes (Pima Indians) — behind a single `ModelService` and a shared, condition-aware safety/explanation layer. **114 backend tests**, Dockerised, with a cross-dataset comparative evaluation as a first-class output. Kotlin · Jetpack Compose · Hilt · Room · WorkManager · FastAPI · scikit-learn · Docker. This is also the paper that is currently under review for publishing.
 
 ### sim-engine — multi-agent simulation engine
-*Private — available on request* · [github.com/benpullen03/sim-engine](https://github.com/benpullen03/sim-engine)
+[github.com/benpullen03/sim-engine](https://github.com/benpullen03/sim-engine)
 
 Browser-based engine running thousands of autonomous agents in real time, with a uniform spatial-hashing grid for neighbour queries (intrusive linked lists over `Int32Array` head/next, no per-step allocations), a fixed-timestep integrator with a frame-time accumulator, and a binary WebSocket multiplayer protocol with keyframes + delta frames + `bufferedAmount`-based backpressure. Vanilla JavaScript · HTML5 Canvas · D3.js · Web Workers · Node `ws`.
 
 ### ai-robot-navigation — comparative RL / classical / ML study
-*Private — available on request* · [github.com/benpullen03/ai-robot-navigation](https://github.com/benpullen03/ai-robot-navigation)
+[github.com/benpullen03/ai-robot-navigation](https://github.com/benpullen03/ai-robot-navigation)
 
 Five families of approach run through one shared GridWorld harness — tabular Q-Learning and SARSA (with curriculum and state-abstraction variants), classical baselines (A*, greedy Manhattan, random), supervised k-NN over episode features, and unsupervised k-Means + PCA + t-SNE for trajectory analysis. The evaluation isn't anecdotal — every method writes into the same `outputs/data/` and `outputs/plots/` directories, so the comparison is a CSV join. Python · NumPy · scikit-learn · matplotlib · NetLogo bridge.
 
 ### careconnect — Clean Architecture Android app
-*Private — available on request* · [github.com/benpullen03/careconnect](https://github.com/benpullen03/careconnect)
+[github.com/benpullen03/careconnect](https://github.com/benpullen03/careconnect)
 
 Single Android app with role-gated UI for two distinct actors, designed around intermittent connectivity and GDPR Article 9 obligations. Offline-first with a row-level `syncStatus` column, `SyncWorker` with per-queue exception isolation, `EncryptedSharedPreferences`-backed bearer token, accessibility-first typography (16/18 sp defaults, high-contrast palette, grouped TalkBack semantics), and backup-rules excluding the database from cloud sync. Kotlin · Jetpack Compose · Hilt · Room · WorkManager · Retrofit · DataStore.
 
